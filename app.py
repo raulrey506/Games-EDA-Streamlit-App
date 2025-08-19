@@ -13,7 +13,7 @@ from sklearn.metrics import mean_absolute_error, r2_score
 
 st.set_page_config(page_title="EDA & Mini-Modelo - Raul Rey", layout="wide")
 
-st.title("📊 Proyecto de Portafolio — EDA & Mini-Modelo")
+st.title("📊 Proyecto de Portafolio games-n-graphs 🎮📊 — EDA & Mini-Modelo")
 st.markdown("Autor: **Raul Rey**")
 
 uploaded_file = st.file_uploader("Sube tu archivo CSV (ejemplo: games.csv)", type=["csv"])
